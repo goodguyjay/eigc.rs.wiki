@@ -77,10 +77,6 @@ cargo run
 
 O Cargo vai usar automaticamente o `lld-link.exe` como linker, conforme configurado no `.cargo/config.toml`.
 
-## macOS
-
-A configuração de linker no macOS é diferente da do Windows — se precisar, o Rodger pode ajudar a configurar o `config.toml` para esse sistema.
-
 ## Alternativa (não recomendada, mas funcional)
 
 Se você não quiser lidar com essa configuração agora, é possível comentar a linha do linker no `.cargo/config.toml`:
